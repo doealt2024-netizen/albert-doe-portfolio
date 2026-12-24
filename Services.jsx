@@ -1,11 +1,11 @@
 import { useRef, useState } from 'react'
 import { ChevronRight, X, Send } from 'lucide-react'
 import f1 from './src/f1.jpg'
-import f2 from './src/f2.jpg'
-import f3 from './src/f3.jpg'
-import f4 from './src/f4.jpg'
-import f5 from './src/f5.jpg'
-
+const f1 = '/f1.jpg'
+const f2 = '/f2.jpg'
+const f3 = '/f3.jpg'
+const f4 = '/f4.jpg'
+const f5 = '/f5.jpg'
 // Edit the options inside each service here (same order as the service cards)
 const options = [
   ['Printing', 'Photocopying', 'Scanning', 'Typing', 'Binding', 'Laminating'],
