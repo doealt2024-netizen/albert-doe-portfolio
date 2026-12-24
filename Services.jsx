@@ -1,6 +1,6 @@
 import { useRef, useState } from 'react'
 import { ChevronRight, X, Send } from 'lucide-react'
-import f1 from './src/f1.jpg'
+
 const f1 = '/f1.jpg'
 const f2 = '/f2.jpg'
 const f3 = '/f3.jpg'
