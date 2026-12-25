@@ -2,15 +2,15 @@ import Globe from './Globe.jsx'
 import Services from './Services.jsx'
 import Uploads from './Uploads.jsx'
 import { useState, useEffect } from 'react'
-const hero = '/hero.jpg'
-const about = '/about.jpg'
-const desk = '/desk.jpg'
-const lab = '/lab.jpg'
-const f1 = '/f1.jpg'
-const f2 = '/f2.jpg'
-const f3 = '/f3.jpg'
-const f4 = '/f4.jpg'
-const f5 = '/f5.jpg'
+const hero = `${import.meta.env.BASE_URL}hero.jpg`
+const about = `${import.meta.env.BASE_URL}about.jpg`
+const desk = `${import.meta.env.BASE_URL}desk.jpg`
+const lab = `${import.meta.env.BASE_URL}lab.jpg`
+const f1 = `${import.meta.env.BASE_URL}f1.jpg`
+const f2 = `${import.meta.env.BASE_URL}f2.jpg`
+const f3 = `${import.meta.env.BASE_URL}f3.jpg`
+const f4 = `${import.meta.env.BASE_URL}f4.jpg`
+const f5 = `${import.meta.env.BASE_URL}f5.jpg`
 
 import {
   ArrowRight, ArrowUpRight, Menu, X, Sun, Moon, Mail, Phone,
