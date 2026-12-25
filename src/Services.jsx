@@ -1,10 +1,10 @@
 import { useRef, useState } from 'react'
 import { ChevronRight, X, Send } from 'lucide-react'
-const f1 = '/f1.jpg'
-const f2 = '/f2.jpg'
-const f3 = '/f3.jpg'
-const f4 = '/f4.jpg'
-const f5 = '/f5.jpg'
+const f1 = `${import.meta.env.BASE_URL}f1.jpg`
+const f2 = `${import.meta.env.BASE_URL}f2.jpg`
+const f3 = `${import.meta.env.BASE_URL}f3.jpg`
+const f4 = `${import.meta.env.BASE_URL}f4.jpg`
+const f5 = `${import.meta.env.BASE_URL}f5.jpg`
 
 // Edit the options inside each service here (same order as the service cards)
 const options = [
